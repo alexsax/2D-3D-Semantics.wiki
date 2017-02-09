@@ -18,9 +18,27 @@ Certain areas in the dataset represent parts of buildings with similarities in t
 <table>
 <tr>
 <td>Fold #</td>
+<td>Training</td>
+<td>Testing</td>
 </tr>
-</table> 		Training 			Testing
-			(Area #) 		``	(Area #)
-1 			1, 2, 3, 4, 6 		5
-2 			1, 3, 5, 6 			2, 4
-3 			2, 4, 5 			1, 3, 6
+<tr>
+<td></td>
+<td>(Area #)</td>
+<td>(Area #)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1, 2, 3, 4, 6</td>
+<td>5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1, 3, 5, 6</td>
+<td>2, 4</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2, 4, 5</td>
+<td>1, 3, 6</td>
+</tr>
+</table>
