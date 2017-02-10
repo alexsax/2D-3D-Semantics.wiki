@@ -7,7 +7,7 @@ The dataset contains colored point clouds and textured meshes for each scanned a
 **3D Point Cloud:** The raw colored 3D point clouds along with both object and scene instance-level annotations per point, (tightest) axis-aligned bounding boxes and voxels with binary occupancy and point correpsondence are stored in the Area_#_PointCloud.mat file. The variables are stored in the form of nested structs:
 ```
 - Area: --> name: the area name as: Area_#
-		--> Disjoint-Space: struct with information on the individual spaces in the buidling.
+		--> Disjoint-Space: struct with information on the individual spaces in the building.
 ```
 
 In each *Disjoint_Space* struct:
