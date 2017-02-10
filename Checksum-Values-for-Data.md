@@ -8,21 +8,21 @@ To generate your MD5 checksum on Linux, run `md5sum path/to/file` on the downloa
 ### No XYZ
 | File Name | MD5 checksum |
 | --- | --- |
-| area_1_noXYZ.tar | 7da0337b5648bc2b6106912968be7879 |
-| area_2_noXYZ.tar | 1ebabab79d96cbb3000011818db949ae |
-| area_3_noXYZ.tar | f24100ce12d7ad6405aac3be44f9b9cf |
-| area_4_noXYZ.tar | 92cf520fdb76a6a53fefbaa30c5bdf91 |
-| area_5a_noXYZ.tar | 2a02721bf645ae51d63f313eb733a251 |
-| area_5b_noXYZ.tar | 0563dc709658dd1913b7210361cf571b |
-| area_6_noXYZ.tar | 9556dd981c9557b8cf75e2f7aed03e44 |
+| area_1_noXYZ.tar | f0040b9379425702163e34207caa16ad |
+| area_2_noXYZ.tar | 47f1ecc6a28040c98379a7ae30d09f32 |
+| area_3_noXYZ.tar | d1d5f2438bfbbd1248516fb6db33a42e |
+| area_4_noXYZ.tar | c1d467e75de628b2c22572dedb00cddb |
+| area_5a_noXYZ.tar | 93528b9b0dfd0ca03159ff18b9360e0a |
+| area_5b_noXYZ.tar | 9313e994b3f61a6ee47776dde62aae3c |
+| area_6_noXYZ.tar | 2e0808313d7d87821ec169ed0c470331 |
 
 ### With XYZ
 | File Name | MD5 checksum |
 | --- | --- |
-| area_1_with_xyz.tar | ca2528f653da485546db74ccf4d332b5 |
-| area_2_with_xyz.tar | 57ede10edf1ed5fb1d0a64c595e095c6 |
-| area_3_with_xyz.tar | 71cb07133dbe946d371e1d57624b1da5 |
-| area_4_with_xyz.tar | 40cb499c4d8f5cf1cc7a943129024f34 |
-| area_5a_with_xyz.tar | 4c17c1ffe21aa19f2e8e0688deb1d0a4 |
-| area_5b_with_xyz.tar | 213e42f2772a4a9b2c3c5af75845f952 |
-| area_6_with_xyz.tar | add423d6f69f09459e525118f54bb38f |
+| area_1_withXYZ.tar | ecdfde6afec573c1548bea18b523eb25 |
+| area_2_withXYZ.tar | 5cb0f7b093696bb48e6a76f2056138e4 |
+| area_3_withXYZ.tar | 1437e0435e9c61c46cbf10eefee78a74 |
+| area_4_withXYZ.tar | 1f34483867917a0e85b8e0a33146a6b5 |
+| area_5a_withXYZ.tar | 1315c470f40054b4b2c79d380f2ab065 |
+| area_5b_withXYZ.tar | 1460beb6a9b47a84157efb9a74464390 |
+| area_6_withXYZ.tar | 7e01420067193824458c81bbd2dc48f2 |
