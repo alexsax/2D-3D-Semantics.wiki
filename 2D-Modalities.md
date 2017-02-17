@@ -38,4 +38,26 @@ Global XYZ images contain the ground-truth location of each pixel in the mesh. T
 Normals are 127.5-centered per-channel surface normal images. For panoramic images, these normals are relative to the global corodinate system. Since the global coordinate system is impossible to determine from a sampled image, the `normal` images in `/data` have their normals defined relative to the direction the camera is facing. The normals axis-color convention is the same one used by NYU RGB-D. Areas where the mesh is missing have pixel color #808080. 
 
 **Semantic:**
-Semantic images come in two variants, `semantic` and `semantic_pretty`. They both include information from the point cloud annotations, but only the `semantic` version should be used for learning. The `semantic` images have RGB images which are direct 24-bit base-256 integers which contain an index into `/assets/semantic_labels.json`. Pixels where the data is missing are encoded with the color #0D0D0D which is larger than the `len( labels )`.
+Semantic images come in two variants, `semantic` and `semantic_pretty`. They both include information from the point cloud annotations, but only the `semantic` version should be used for learning. The labels can be found in assets/semantic_labels.json, and images can be parsed using some of the convenience functions in utils.py.
+Specifically: The semantic images are encoded as 3-channel 8-bit PNGs which are interpreted as 24-bit base-256 integers which are an index into the labels array in semantic_labels.json.
+
+To make this concrete, take the following semantic panorama:
+
+camera_04a287849657478ea774727e5bff5202_office_3_frame_equirectangular_domain_semantic
+
+Let's say that you've loaded the image into memory and it's stored as a numpy array called img and want the label for the pixel at (1500, 2000) which is the leftmost sofa chair in this image. utils.py provides get_index, load_labels and parse_labels for extracting the label information. Here is what your code might look like:
+
+from scipy.misc import imread
+from assets.utils import *  # Assets should be downloaded from this repo
+labels = load_labels( '/path/to/assets/semantic_labels.json' )
+
+img = imread(  '/path/to/image.png' )
+pix = img[ 1500,2000 ]
+instance_label = labels[ get_index( pix ) ]
+instance_label_as_dict = parse_label( instance_label )
+print instance_label_as_dict
+Gives
+{'instance_num': 5, 'instance_class': u'sofa', 'room_num': 3, 'room_type': u'office', 'area_num': 3}
+Here we can see that this is the 5th instance of class 'sofa' in area 3.
+
+Finally, note that pixels where the data is missing are encoded with the color #0D0D0D which is larger than the len( labels ).
